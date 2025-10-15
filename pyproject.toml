@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "airline ticket prices forecast"
+version = "0.1.0"
+description = "prices forecast"
+authors = ["Mikhail Ozernov <ozzygogogo@gmail.com>"]
+license = "MIT"
+readme = "README.md"
+packages = [{ include = "src" }]
+
+[tool.poetry.dependencies]
+python = "3.11.7"
+numpy = "^2.2"          # NumPy 2.2 supports Python 3.11–3.13
+pandas = "^2.3"         # pandas 2.3 supports Python 3.9–3.12
+scipy = "^1.13"         # SciPy 1.13+ works with NumPy 2.x
+scikit-learn = "^1.5"   # 1.5 supports Python 3.9–3.12 (OK for 3.11)
+lightgbm = "^4.6.0"
+mlflow = "^3.4.0"
+fastapi = "^0.115.0"
+uvicorn = {version = "^0.30.0", extras = ["standard"]}
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

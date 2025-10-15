@@ -1,0 +1,8 @@
+param_grids:
+  lightgbm:
+    model:
+      - LGBMRegressor
+    model__n_estimators: [300, 700]
+    model__learning_rate: [0.03, 0.1]
+    model__num_leaves: [31, 63]
+    model__max_depth: [-1, 8]
